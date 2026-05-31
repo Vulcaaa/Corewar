@@ -1,0 +1,8 @@
+ignore/*
+*.log
+*.o
+a.out
+champions
+corewar
+binaries
+*.json
