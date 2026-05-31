@@ -1,14 +1,12 @@
 # Corewar
 
-![Corewar memory battle](https://raw.githubusercontent.com/Vulcaaa/Corewar/main/preview.png)
+![Corewar](https://raw.githubusercontent.com/kcosta42/Corewar/master/images/Corewar.gif)
 
-*Each color is a warrior's footprint in the shared memory arena — the last one standing wins.*
-
-> **Core War** is a programming game invented in 1984 by D.G. Jones and A.K. Dewdney (*Scientific American*). Warriors — programs written in **Redcode**, a minimalist assembly language — fight inside a shared circular memory. The VM running them is called **MARS** (*Memory Array Redcode Simulator*). Strategies range from simple bombers to self-replicating imps and forking swarms.
+> Two programs fight in a shared memory arena. The last one standing wins. Welcome to Core War — a 1984 programming game where warriors written in **Redcode** battle inside a virtual machine called **MARS**.
 
 ## About
 
-A **MARS virtual machine** implemented from scratch in **C**, loading and running Redcode warrior programs in a shared 6 KB arena. Includes a **ncurses visualizer** (bonus) to watch the battle in real time.
+A **MARS virtual machine** implemented from scratch in **C**, loading and running Redcode warrior programs in a shared 6 KB arena. Includes a **ncurses visualizer** to watch the battle in real time.
 
 ## Features
 
@@ -30,7 +28,7 @@ make bonus    # with ncurses visualizer
 
 ```bash
 ./corewar [-dump N] <warrior1.cor> [warrior2.cor] ...
-./corewar_bonus warrior1.cor warrior2.cor   # with visualizer
+./corewar_bonus warrior1.cor warrior2.cor
 ```
 
 ## Credits
